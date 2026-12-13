@@ -1,6 +1,6 @@
 cask "piko" do
-  version "0.16.0"
-  sha256 "3bf6f46cccf844a7284a32e068c23507734d2d1fbd202814d31b1cdbdd8a696a"
+  version "0.17.0"
+  sha256 "92123af0b20d3295b45604a902fff2a669976be3328cf897dd85884a8a67a307"
 
   url "https://github.com/morishuz/piko/releases/download/v#{version}/Piko-macOS-arm64.zip"
   name "Piko"
