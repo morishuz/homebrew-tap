@@ -1,6 +1,6 @@
 cask "frame-extractor" do
-  version "0.4.0"
-  sha256 "21cc53a304929cc8712aaec05822b14c12f8f6f6e96a9fc53f959784b0ec067d"
+  version "0.4.1"
+  sha256 "fd4f23fe66207818738bee2b0da8f955352fea66c6ef3019efbe147da2d617f0"
 
   url "https://github.com/morishuz/adaptive-frame-extractor/releases/download/v#{version}/Frame-Extractor-#{version.to_s.split("-").first}-macOS-arm64.dmg"
   name "Frame Extractor"
